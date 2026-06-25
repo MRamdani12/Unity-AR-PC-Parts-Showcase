@@ -10,7 +10,7 @@ An interactive augmented reality application built with **Unity** and **Vuforia*
 | -------------------------------------------- | ---------------------------------------- |
 | ![Inside Unity](images/unity-screenshot.png) | ![Motherboard](images/motherboard.jpeg)  |
 | -------------------------------------------- | ---------------------------------------- |
-| ![PSU](images/PSU.jpeg)                      | ![GPU](images/gpu.jpeg)                  |
+| ![PSU](images/PSU.jpeg)                      | ![GPU](images/GPU.jpeg)                  |
 | -------------------------------------------- | ---------------------------------------- |
 | ![NIC](images/NIC.jpeg)                      | ![HDD](images/HDD.jpeg)                  |
 | -------------------------------------------- | ---------------------------------------- |
@@ -34,7 +34,7 @@ Before getting started, make sure you have the following installed:
 Clone or download this repository to your local machine:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+git clone https://github.com/MRamdani12/Unity-AR-PC-Parts-Showcase.git
 ```
 
 Or click **Code → Download ZIP** on GitHub, then extract it to a folder of your choice.
