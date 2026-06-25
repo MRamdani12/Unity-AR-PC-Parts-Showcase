@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="nic" size="0.030000 0.020945" />
+    <ImageTarget name="hardisk" size="0.026000 0.036449" />
+    <ImageTarget name="psu" size="1.000000 0.796748" />
+    <ImageTarget name="motherboard" size="0.300000 0.362931" />
+    <ImageTarget name="gpu" size="0.300000 0.147264" />
+  </Tracking>
+</QCARConfig>
