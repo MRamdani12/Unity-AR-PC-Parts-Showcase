@@ -4,16 +4,7 @@ An interactive augmented reality application built with **Unity** and **Vuforia*
 
 ## 📸 Screenshots
 
-<!-- Add your screenshot filenames below. Example: ![Screenshot](images/screenshot1.png) -->
-
-|                                              |                                          |
-| -------------------------------------------- | ---------------------------------------- |
-| ![Inside Unity](images/unity-screenshot.png) | ![Motherboard](images/motherboard.jpeg)  |
-| -------------------------------------------- | ---------------------------------------- |
-| ![PSU](images/PSU.jpeg)                      | ![GPU](images/GPU.jpeg)                  |
-| -------------------------------------------- | ---------------------------------------- |
-| ![NIC](images/NIC.jpeg)                      | ![HDD](images/HDD.jpeg)                  |
-| -------------------------------------------- | ---------------------------------------- |
+![Project Showcase](images/project_showcase.png)
 
 ---
 
